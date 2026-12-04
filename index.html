@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard Notepad — Your data. Your perspective.</title>
+  <meta name="description" content="A local-first dashboard workspace for Windows. Turn CSV and JSON files into clear visualisations, explore with SQL, and bring your own AI assistant.">
+  <meta name="theme-color" content="#203e34">
+  <meta property="og:title" content="Dashboard Notepad — Your data. Your perspective.">
+  <meta property="og:description" content="A little clarity for your data. Local dashboards, read-only SQL, and optional AI for Windows.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://dashboardnotepad.com/">
+  <meta property="og:image" content="https://dashboardnotepad.com/dashboard.png">
+  <link rel="canonical" href="https://dashboardnotepad.com/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <script src="theme.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header wrap">
+  <a class="brand" href="#" aria-label="Dashboard Notepad home"><span class="brand-icon" aria-hidden="true">▥</span><span>Dashboard <strong>Notepad</strong></span></a>
+  <nav aria-label="Main navigation"><a href="#workspace">Workspace</a><a href="#features">Features</a><a href="#questions">FAQ</a><a class="nav-cta" href="#availability">Early preview</a><button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" hidden><span aria-hidden="true">☾</span><span>Dark mode</span></button></nav>
+</header>
+<main id="main">
+  <section class="hero wrap">
+    <p class="eyebrow">YOUR PERSONAL DATA WORKSPACE · FOR WINDOWS</p>
+    <h1>A little clarity.<br><em>A bigger picture.</em></h1>
+    <p class="intro">Turn everyday data into dashboards that make sense.<br class="desktop-break"> A calm, local workspace for exploring, asking, and understanding.</p>
+    <div class="actions"><a class="button primary" href="#workspace">Explore the workspace</a><a class="button secondary" href="#availability">About the preview</a></div>
+    <p class="hero-note">Local-first by design <span>·</span> CSV &amp; JSON <span>·</span> Your choice of AI</p>
+    <figure class="product" id="workspace"><div class="window-bar"><span class="window-dots" aria-hidden="true">● ● ●</span><span>Dashboard Notepad / Business overview</span><span class="window-label">WINDOWS APP</span></div><img src="dashboard.png" width="1500" height="1100" alt="Dashboard Notepad showing a business dashboard with revenue metrics, a monthly trend, channel breakdown and regional comparisons."><figcaption>Real app. Example dashboard. Fictional data.</figcaption></figure>
+  </section>
+  <section class="principles wrap" aria-label="At a glance"><div><strong>16</strong><span>ways to visualise</span></div><div><strong>5</strong><span>example projects to explore</span></div><div><strong>Your PC</strong><span>your workspace, stored locally</span></div></section>
+  <section class="section wrap" id="features">
+    <div class="section-heading"><p class="eyebrow">FROM RAW DATA TO A CLEARER VIEW</p><h2>Less setup.<br>More discovery.</h2><p>A notebook-like space for the numbers you work with. Keep your datasets, saved queries, and dashboards together in separate project workspaces.</p></div>
+    <div class="feature-grid">
+      <article><span class="feature-icon" aria-hidden="true">▤</span><h3>Start with your files</h3><p>Import CSV or flat JSON, preview the inferred schema, and turn a snapshot of your data into something useful.</p><span class="tag">CSV + JSON</span></article>
+      <article><span class="feature-icon" aria-hidden="true">▥</span><h3>Find the right perspective</h3><p>Combine metrics, charts, tables, and notes. Reorder tiles and build a view that tells your data’s story.</p><span class="tag">16 tile types</span></article>
+      <article><span class="feature-icon code" aria-hidden="true">&lt;/&gt;</span><h3>Keep the question, too</h3><p>Explore with read-only SQLite queries, save useful questions, and create dashboard tiles from the results.</p><span class="tag">Read-only SQL</span></article>
+    </div>
+  </section>
+  <section class="ai-section"><div class="wrap ai-layout"><div><p class="eyebrow">A LITTLE HELP SEEING CLEARLY</p><h2>Your data.<br>Your thinking partner.</h2><p>Connect your own OpenAI-compatible provider to help suggest SQL and propose dashboards. Review the suggestions, then decide what to run or apply.</p><p>AI is optional. Importing, querying, and exploring your dashboards work without it.</p><a class="text-link" href="#questions">Understand how data sharing works</a></div><div class="conversation" aria-label="Illustrative AI workflow"><span class="conversation-label">THE IDEA</span><p class="prompt">“Help me explore monthly revenue by region.”</p><div class="response"><span aria-hidden="true">✧</span><div><h3>A starting point for your next question</h3><p>Ask with workspace context. Review a proposed query. Choose what becomes a dashboard.</p></div></div><div class="review-note">Your provider. Your review. Your decision.</div></div></div></section>
+  <section class="section wrap examples"><div><p class="eyebrow">A HEAD START, INCLUDED</p><h2>Find your first<br>“that’s interesting.”</h2><p>Explore five example projects with fictional data before bringing your own. From household budgets to software delivery, there’s more than one way to see the bigger picture.</p></div><ul class="example-list"><li><span>Business performance</span><small>Revenue, channels &amp; regions</small></li><li><span>Software delivery</span><small>A different view of your work</small></li><li><span>Household budget</span><small>Make room for the everyday</small></li><li><span>Environment monitoring</span><small>Explore patterns over time</small></li><li><span>Visualisation showcase</span><small>Discover the chart catalogue</small></li></ul></section>
+  <section class="section wrap faq" id="questions"><div><p class="eyebrow">GOOD QUESTIONS</p><h2>A few things<br>worth knowing.</h2></div><div class="questions"><details open><summary>Where does my data live?</summary><p>Datasets, dashboards, queries, and chat history are stored in local SQLite files on your PC. AI requests go to the provider you configure. Local MCP sharing is opt-in.</p></details><details><summary>Do I need an AI subscription?</summary><p>No AI provider is needed for the core dashboard features. If you choose to use AI, configure your own compatible endpoint, model, and credentials. Your provider’s availability and charges apply.</p></details><details><summary>What is sent to my AI provider?</summary><p>When you send a message, the app includes dataset schemas and recent conversation. Preview records are optional: enabling that option includes up to 20 rows from the selected dataset.</p></details><details><summary>Which versions of Windows are supported?</summary><p>The initial app targets Windows 11 x64 and requires the Microsoft Edge WebView2 Runtime. Windows 10 and ARM64 have not been validated.</p></details><details><summary>Can I download it yet?</summary><p>Dashboard Notepad is in early preview. A public installer and Microsoft Store release are not available from this page yet. The screenshots show the working initial application.</p></details></div></section>
+  <section class="wrap availability" id="availability"><p class="eyebrow">DASHBOARD NOTEPAD · EARLY PREVIEW</p><h2>A home for your next insight.</h2><p>A Windows workspace for curious minds and everyday data.<br>Public download details will appear here when available.</p><a class="button light" href="https://devnotepads.com/">Explore the Notepad family</a><span class="release-note">Built for Windows 11 · Public release coming later</span></section>
+</main>
+<footer class="wrap"><a class="brand" href="#"><span class="brand-icon" aria-hidden="true">▥</span><span>Dashboard <strong>Notepad</strong></span></a><p>Your data. Your perspective.</p><a href="https://devnotepads.com/">Part of the Notepad family</a></footer>
+</body>
+</html>
